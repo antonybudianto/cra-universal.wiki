@@ -1,2 +1,2 @@
 List of caveats when doing SSR:
-- Cannot do SSR for svg imported file
+- Importing svg file will cause runtime error on development, but the errors are gone after production build
