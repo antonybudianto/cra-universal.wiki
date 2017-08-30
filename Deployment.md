@@ -1,7 +1,10 @@
 Here are some deployment service you can try:
 
 ### [Now by Zeit](https://zeit.co/now)
-After building your app using `cra-universal build`, don't forget to remove npm build script and update your npm start script to `node build/bundle.js`
+- Build your app using `cra-universal build`
+- Remove npm `build` script 
+- and update your npm `start` script to `node build/bundle.js`
+- Run command `now` inside `./dist`
 
 ___
 
