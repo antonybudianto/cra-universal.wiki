@@ -35,4 +35,5 @@ https://medium.com/@antonybudianto/server-side-rendering-with-react-and-firebase
   exports.app = functions.https.onRequest(app);
   ```
 - Add your server dependencies into your function `package.json`
+- Remove `./build/index.html` (it distracts root path SSR)
 - Deploy using Firebase CLI `firebase deploy`
