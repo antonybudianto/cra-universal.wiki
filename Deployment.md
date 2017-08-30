@@ -12,7 +12,7 @@ ___
 ### [Firebase Functions by Google](https://firebase.google.com)
 https://medium.com/@antonybudianto/server-side-rendering-with-react-and-firebase-functions-cd67fdb2b605
 - Copy `./dist` inside your `./functions/` and rename it to `./functions/server`
-- Update your rewrite 
+- Update your rewrite on `firebase.json`
   ```json
   {
     "source": "**",
