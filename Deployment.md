@@ -1,15 +1,17 @@
-Here are some deployment service you can try:
+Here are some deployment services you can try:
+
+These tutorials assumed that you've build your app using `cra-universal build`
 
 ### [Now by Zeit](https://zeit.co/now)
-- Build your app using `cra-universal build`
 - Remove npm `build` script 
 - and update your npm `start` script to `node build/bundle.js`
 - Run command `now` inside `./dist`
 
 ___
 
-### [Firebase by Google](https://firebase.google.com)
+### [Firebase Functions by Google](https://firebase.google.com)
 https://medium.com/@antonybudianto/server-side-rendering-with-react-and-firebase-functions-cd67fdb2b605
+- Copy `./dist` inside your `./functions/` and rename it to `./functions/server`
 - Update your rewrite 
   ```json
   {
@@ -33,3 +35,4 @@ https://medium.com/@antonybudianto/server-side-rendering-with-react-and-firebase
   exports.app = functions.https.onRequest(app);
   ```
 - Add your server dependencies into your function `package.json`
+- Deploy using Firebase CLI `firebase deploy`
