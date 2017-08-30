@@ -14,6 +14,12 @@ https://medium.com/@antonybudianto/server-side-rendering-with-react-and-firebase
     "function": "app"
   }
   ```
+- Update your `webpack.config.js`
+  ```js
+  module.exports = {
+  // For Firebase function/package bundle
+  entry: './src/app.js', // Initially, it's ./src/index.js
+  ```
 - Update your `index.js`
   ```js
   const functions = require('firebase-functions');
