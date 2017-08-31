@@ -1,9 +1,9 @@
 Welcome to the CRA Universal wiki!
 
 ## Introduction
-It's a simple CLI to initialize and build an Express server project inside your CRA app, and you will get Server-side rendering with Code-splitting features.
+It's a simple CLI to initialize and build an Express server inside your CRA app, featuring Server-side rendering with Code-splitting features.
 
-Currently you can visit my [website](https://antonybudianto.com) for demo. I'll prepare for general demo soon!
+Currently you can visit my [website](https://antonybudianto.com) for SSR with Code-splitting demo.
 
 Contributions are welcomed!
 
