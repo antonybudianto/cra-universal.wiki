@@ -3,6 +3,7 @@ This is how you integrate [React Router](https://github.com/ReactTraining/react-
 ```js
 // server/src/app.js
 
+// async/await support coming soon
 function handleUniversalRender(req, res) {
   const context = {};
   const markup = renderToString(
@@ -13,7 +14,7 @@ function handleUniversalRender(req, res) {
 
   if (context.url) {
     res.redirect(301, context.url);
-    return null;
+    return;
   }
 
   return markup;
@@ -25,7 +26,7 @@ const app = createReactAppExpress({
 });
 ```
 
-**Note:** Make sure `App.js` didn't render `BrowserRouter`, and wrap `BrowserRouter` on `src/index.js`
+**Note:** Make sure `App.js` didn't render `BrowserRouter`, but put it on `src/index.js` or outer files
 
 ```js
 // src/index.js
