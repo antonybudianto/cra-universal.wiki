@@ -3,11 +3,6 @@ This is how you integrate [React Router](https://github.com/ReactTraining/react-
 ```js
 // server/src/app.js
 
-const app = createReactAppExpress({
-  clientBuildPath,
-  universalRender: handleUniversalRender
-});
-
 function handleUniversalRender(req, res) {
   const context = {};
   const markup = renderToString(
@@ -23,6 +18,11 @@ function handleUniversalRender(req, res) {
 
   return markup;
 }
+
+const app = createReactAppExpress({
+  clientBuildPath,
+  universalRender: handleUniversalRender
+});
 ```
 
 **Note:** Make sure `App.js` didn't render `BrowserRouter`, and wrap `BrowserRouter` on `src/index.js`
