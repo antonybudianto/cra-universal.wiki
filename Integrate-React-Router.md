@@ -3,7 +3,7 @@ This is how you integrate [React Router](https://github.com/ReactTraining/react-
 ```js
 // server/src/app.js
 
-// async/await support coming soon
+// you can use `async` function too
 function handleUniversalRender(req, res) {
   const context = {};
   const markup = renderToString(
