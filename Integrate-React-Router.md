@@ -31,7 +31,7 @@ const app = createReactAppExpress({
 ```js
 // src/index.js
 
-render(
+ReactDOM.hydrate(
   <BrowserRouter>
     <App />
   </BrowserRouter>,
