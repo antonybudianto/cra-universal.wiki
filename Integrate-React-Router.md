@@ -6,7 +6,7 @@ This is how you integrate [React Router](https://github.com/ReactTraining/react-
 // you can use `async` function too
 function handleUniversalRender(req, res) {
   const context = {};
-  const markup = renderToString(
+  const stream = renderToNodeStream(
     <StaticRouter location={req.url} context={context}>
       <App />
     </StaticRouter>
@@ -17,7 +17,7 @@ function handleUniversalRender(req, res) {
     return;
   }
 
-  return markup;
+  return stream;
 }
 
 const app = createReactAppExpress({
