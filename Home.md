@@ -7,6 +7,10 @@ Currently you can visit my [website](https://antonybudianto.com) for SSR with Co
 
 Contributions are welcomed!
 
+## Non-CRA users
+This CLI will probably work on non-CRA users if they follow some of required CRA conventions 
+- **src/index.js**
+- `<div id="root">...</div>`
 
 ## Related articles:
 https://medium.com/@antonybudianto/server-side-rendering-with-react-and-firebase-functions-cd67fdb2b605
