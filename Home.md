@@ -9,7 +9,7 @@ Contributions are welcomed!
 
 ## Non-CRA users
 This CLI will probably work on non-CRA users if they follow some of required CRA conventions 
-- **src/index.js**
+- **src/index.js**, **src/App.js**
 - `<div id="root">...</div>`
 
 ## Related articles:
