@@ -1,8 +1,10 @@
 ```js
-import { renderToNodeStream } from "react-dom/server";
+// server/src/app.js
+
 import path from "path";
-import { Provider } from "react-redux";
 import React from "react";
+import { renderToNodeStream } from "react-dom/server";
+import { Provider } from "react-redux";
 import { createReactAppExpress } from "create-react-app-express";
 
 import App from "../../src/App";
