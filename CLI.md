@@ -5,6 +5,13 @@ cra-universal init
 
 It will copy `./templates/server` into the current directory (it should be run on CRA client root)
 
+## Start
+```sh
+cra-universal start
+```
+
+This will start both CRA client and server for development
+
 ## Build
 ```sh
 cra-universal build
