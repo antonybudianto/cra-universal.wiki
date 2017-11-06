@@ -3,6 +3,8 @@ Welcome to the CRA Universal wiki!
 ## Introduction
 It's a simple CLI to initialize and build an Express server inside your CRA app, featuring Server-side rendering with Code-splitting features.
 
+Under the hood, it depends on [create-react-app-express](https://github.com/antonybudianto/create-react-app-express) middleware, if you have specific needs, you can make a fork of it and change your dependency.
+
 Currently you can visit my [website](https://antonybudianto.com) for SSR with Code-splitting demo.
 
 Contributions are welcomed!
