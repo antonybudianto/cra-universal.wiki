@@ -1,1 +1,1 @@
-Please use https://github.com/smooth-code/loadable-components for code-splitting your apps
+CRA Universal supports [loadable-components](https://github.com/smooth-code/loadable-components) for code-splitting with SSR. Please see `./docs` for example
