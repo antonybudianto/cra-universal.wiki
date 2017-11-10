@@ -1,0 +1,1 @@
+Please use https://github.com/smooth-code/loadable-components for code-splitting your apps
