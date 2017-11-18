@@ -1,1 +1,1 @@
-CRA Universal supports [loadable-components](https://github.com/smooth-code/loadable-components) for code-splitting with SSR. Please see `./docs` for example
+CRA Universal supports code-splitting with SSR using [loadable-components](https://github.com/smooth-code/loadable-components). Please see `./docs` for example.
