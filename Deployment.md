@@ -3,9 +3,10 @@ Here are some deployment services you can try:
 These tutorials assumed that you've build your app using `cra-universal build`
 
 ### [Now by Zeit](https://zeit.co/now)
-- Remove npm `build` script 
+- Edit `package.json`, remove `build`, and `test` scripts
 - and update your npm `start` script to `node build/bundle.js`
 - Run command `now` inside `./dist`
+- Optional: you might need to remove your sourcemaps for free plan
 
 ___
 
