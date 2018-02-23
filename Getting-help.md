@@ -9,6 +9,6 @@ If you have issue specific to your needs/problems, Instead, please do:
 Please, be noted, no one, I mean, no one, is obligated to help you in ANY means. Remember this is MIT licensed.
 Don't waste our time posting questions like “how do I do X with cra-universal” and “my code doesn't work”. This is not the primary purpose of the issue tracker. Don't abuse.
 
-Any abuses will get you blocked.
+Any abuses will get you blocked permanently.
 
 Best regards.
