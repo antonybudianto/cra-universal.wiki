@@ -1,14 +1,14 @@
-# GitHub issue is for issue/bugs tracker, not your app's issue
+# GitHub issue is for issue/bugs/feature-request tracker, not your app's issue
 
 If you have issue specific to your needs/problems, Instead, please do:
-- READ the README.md and wiki properly
-- Make sure your problem is really about cra-universal's bug, not **wrong usage**
+- **READ** the README.md and wiki properly
+- Make sure your problem is really about cra-universal's **bug**, not **wrong usage**
 - Ask on [StackOverflow](https://stackoverflow.com/search?q=cra-universal), most recommended of all
 - Create a Pull Request with your solutions to your problem
 
-Please, be noted, no one, I mean, no one, is obligated to help you in ANY means. Remember this is MIT licensed.
-Don't waste our time posting questions like “how do I do X with cra-universal” and “my code doesn't work”. This is not the primary purpose of the issue tracker. Don't abuse.
+Please, be noted, no one, I mean, no one, is obligated to help you in ANY means. Remember this is [MIT licensed](https://github.com/antonybudianto/cra-universal/blob/master/LICENSE).
+I don't want to see any "why my code didn't work" or "why no update". This is not the primary purpose of the issue tracker. Don't abuse.
 
-Any abuses will get you blocked permanently.
+Any abuses will get you **blocked** permanently. You can also fork it as your own if you have specific needs.
 
 Best regards.
