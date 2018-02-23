@@ -3,7 +3,7 @@
 If you have issue specific to your needs/problems, Instead, please do:
 - READ the README.md and wiki properly
 - Make sure your problem is really about cra-universal's bug, not **wrong usage**
-- Ask on StackOverflow
+- Ask on [StackOverflow](https://stackoverflow.com/search?q=cra-universal)
 - Create a Pull Request with your solutions to your problem
 
 Please, be noted, no one, I mean, no one, is obligated to help you in ANY means. Remember this is MIT licensed.
