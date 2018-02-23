@@ -1,4 +1,4 @@
-# GitHub issue is for issue/bugs/feature-request tracker, not your app's issue
+# GitHub issue is for issue/bugs/feature-request tracker, NOT your app's issue
 
 If you have issue specific to your needs/problems, Instead, please do:
 - **READ** the README.md and wiki properly
