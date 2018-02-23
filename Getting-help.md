@@ -1,0 +1,14 @@
+# GitHub issue is for issue/bugs tracker, not your app's issue
+
+If you have issue specific to your needs/problems, Instead, please do:
+- READ the README.md and wiki properly
+- Make sure your problem is really about cra-universal's bug, not **wrong usage**
+- Ask on StackOverflow
+- Create a Pull Request with your solutions to your problem
+
+Please, be noted, no one, I mean, no one, is obligated to help you in ANY means. Remember this is MIT licensed.
+Don't waste our time posting questions like “how do I do X with cra-universal” and “my code doesn't work”. This is not the primary purpose of the issue tracker. Don't abuse.
+
+Any abuses will get you blocked.
+
+Best regards.
