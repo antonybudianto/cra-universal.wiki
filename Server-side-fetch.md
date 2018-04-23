@@ -3,6 +3,8 @@
 - React router with [config file](https://reacttraining.com/react-router/web/example/route-config)
 
 ```js
+// src/routes/index.js
+
 const routes = [
   {
     path: '/',
@@ -13,10 +15,14 @@ const routes = [
     path: '/feature',
     component: LoadableFeatView
   }
-]
+];
+
+export default routes;
 ```
 
 ```js
+// server/app.js
+
 function getInitialData (ctx, store, routes) {
   const promises = routes.filter(route => matchPath(ctx.req.url, route))
     .map(route => route.component)
@@ -27,6 +33,8 @@ function getInitialData (ctx, store, routes) {
 ```
 
 ```jsx
+// server/app.js
+
 function handleUniversalRender(req, res) {
   const context = {};
   store = createStore(reducer, applyMiddleware(thunk));
@@ -50,6 +58,8 @@ function handleUniversalRender(req, res) {
 ```
 
 ```jsx
+// src/App.js (or somewhere you want to render the init route)
+
 const RouteWithSubRoutes = route => (
   <Route
     path={route.path}
