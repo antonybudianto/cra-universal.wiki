@@ -78,7 +78,9 @@ const RouteWithSubRoutes = route => (
 ```
 
 ```jsx
-// return Promise
+/**
+  @returns {Promise}
+**/
 FeatureView.getInitialProps = (ctx, store) => {
   return store.dispatch(fetchNews())
 }
