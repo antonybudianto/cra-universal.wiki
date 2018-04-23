@@ -35,9 +35,9 @@ function handleUniversalRender(req, res) {
       <App />
     </Provider>
   );
-
   return stream;
 }
+
 const app = createReactAppExpress({
   clientBuildPath,
   universalRender: handleUniversalRender,
