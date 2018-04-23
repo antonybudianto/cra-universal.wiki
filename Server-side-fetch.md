@@ -1,7 +1,7 @@
 ## Prerequisites
 - Redux store implemented, read [here](https://github.com/antonybudianto/cra-universal/wiki/Integrate-Redux)
 - React router with [config file](https://reacttraining.com/react-router/web/example/route-config)
-- Fetch method should be isomorphic, see [isomorphic-fetch](https://github.com/matthew-andrews/isomorphic-fetch)
+- Fetch method should be isomorphic, see [isomorphic-fetch](https://github.com/matthew-andrews/isomorphic-fetch) or [axios](https://github.com/axios/axios)
 
 ```js
 // src/routes/index.js
