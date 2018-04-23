@@ -90,4 +90,4 @@ FeatureView.getInitialProps = (ctx, store) => {
 ```
 
 ## Code sample
-<coming soon>
+> coming soon
