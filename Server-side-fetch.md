@@ -3,6 +3,20 @@
 - React router with [config file](https://reacttraining.com/react-router/web/example/route-config)
 
 ```js
+const routes = [
+  {
+    path: '/',
+    exact: true,
+    component: HomeView
+  },
+  {
+    path: '/feature',
+    component: LoadableFeatView
+  }
+]
+```
+
+```js
 function getInitialData (ctx, store, routes) {
   const promises = routes.filter(route => matchPath(ctx.req.url, route))
     .map(route => route.component)
