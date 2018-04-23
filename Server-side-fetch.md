@@ -26,10 +26,7 @@ function handleUniversalRender(req, res) {
           </Provider>
         </StaticRouter>
       )
-      return getLoadableState(app).then(loadableState => {
-        tag = loadableState.getScriptTag();
-        return ReactDOMServer.renderToNodeStream(app);
-      });
+      return ReactDOMServer.renderToNodeStream(app);
     })
     .catch(err => {
       console.error(err)
