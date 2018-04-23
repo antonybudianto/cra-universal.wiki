@@ -29,3 +29,10 @@ const RouteWithSubRoutes = route => (
   { routes.map((route, i) => <RouteWithSubRoutes key={i} {...route} />) }
 </Switch>
 ```
+
+```jsx
+// return Promise
+FeatureView.getInitialProps = (ctx, store) => {
+  return store.dispatch(fetchNews())
+}
+```
