@@ -11,3 +11,21 @@ function getInitialData (ctx, store, routes) {
   return Promise.all(promises)
 }
 ```
+
+```jsx
+const RouteWithSubRoutes = route => (
+  <Route
+    path={route.path}
+    render={props => (
+      // pass the sub-routes down to keep nesting
+      <route.component {...props} routes={route.routes} />
+    )}
+  />
+);
+```
+
+```jsx
+<Switch>
+  { routes.map((route, i) => <RouteWithSubRoutes key={i} {...route} />) }
+</Switch>
+```
