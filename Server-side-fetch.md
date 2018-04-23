@@ -1,3 +1,5 @@
+:warning: WIP
+
 ## Prerequisites
 - Redux store implemented, read [here](https://github.com/antonybudianto/cra-universal/wiki/Integrate-Redux)
 - React router with [config file](https://reacttraining.com/react-router/web/example/route-config)
@@ -86,3 +88,6 @@ FeatureView.getInitialProps = (ctx, store) => {
   return store.dispatch(fetchNews())
 }
 ```
+
+## Code sample
+<coming soon>
