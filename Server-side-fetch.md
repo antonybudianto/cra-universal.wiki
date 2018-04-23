@@ -1,5 +1,5 @@
 ## Prerequisites
-- Redux store implemented
+- Redux store implemented, read [here](https://github.com/antonybudianto/cra-universal/wiki/Integrate-Redux)
 - React router with [config file](https://reacttraining.com/react-router/web/example/route-config)
 
 ```js
