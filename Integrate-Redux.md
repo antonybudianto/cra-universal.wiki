@@ -41,12 +41,12 @@ function handleUniversalRender(req, res) {
 const app = createReactAppExpress({
   clientBuildPath,
   universalRender: handleUniversalRender,
-  onEndReplace(html) {
-    const state = store.getState()
-    return html.replace('{{SCRIPT}}', `<script>
+  onFinish(req, res, html) {
+    const state = store.getState();
+    const finalHtml = html.replace('{{SCRIPT}}', `<script>
       window.__PRELOADED_STATE__ = ${JSON.stringify(state).replace(/</g, '\\u003c')};
-    </script>`
-    )
+    </script>`);
+    return finalHtml;
   }
 });
 
