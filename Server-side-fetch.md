@@ -1,3 +1,7 @@
+## Prerequisites
+- Redux store implemented, since fetch result will be stored there and the client just need to connect the store.
+- React router with [config file](https://reacttraining.com/react-router/web/example/route-config)
+
 ```js
 function getInitialData (ctx, store, routes) {
   const promises = routes.filter(route => matchPath(ctx.req.url, route))
