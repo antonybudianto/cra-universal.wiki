@@ -13,6 +13,32 @@ function getInitialData (ctx, store, routes) {
 ```
 
 ```jsx
+function handleUniversalRender(req, res) {
+  const context = {};
+  store = createStore(reducer, applyMiddleware(thunk));
+  const expressCtx = { req, res };
+  return getInitialData(expressCtx, store, routes)
+    .then(result => {
+      const app = (
+        <StaticRouter location={req.url} context={context}>
+          <Provider store={store}>
+            <App />
+          </Provider>
+        </StaticRouter>
+      )
+      return getLoadableState(app).then(loadableState => {
+        tag = loadableState.getScriptTag();
+        return ReactDOMServer.renderToNodeStream(app);
+      });
+    })
+    .catch(err => {
+      console.error(err)
+      res.send(500)
+    })
+}
+```
+
+```jsx
 const RouteWithSubRoutes = route => (
   <Route
     path={route.path}
