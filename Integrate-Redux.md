@@ -52,3 +52,6 @@ const app = createReactAppExpress({
 
 module.exports = app;
 ```
+
+References:
+https://redux.js.org/recipes/server-rendering
