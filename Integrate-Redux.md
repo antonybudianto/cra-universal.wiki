@@ -24,7 +24,14 @@ function handleUniversalRender(req, res) {
 }
 const app = createReactAppExpress({
   clientBuildPath,
-  universalRender: handleUniversalRender
+  universalRender: handleUniversalRender,
+  onEndReplace(html) {
+    const state = store.getState()
+    return html.replace('{{SCRIPT}}', `<script>
+      window.__PRELOADED_STATE__ = ${JSON.stringify(state).replace(/</g, '\\u003c')};
+    </script>`
+    )
+  }
 });
 
 module.exports = app;
