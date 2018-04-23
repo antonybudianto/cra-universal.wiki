@@ -1,5 +1,5 @@
 ## Prerequisites
-- Redux store implemented, since fetch result will be stored there and the client just need to connect the store.
+- Redux store implemented
 - React router with [config file](https://reacttraining.com/react-router/web/example/route-config)
 
 ```js
