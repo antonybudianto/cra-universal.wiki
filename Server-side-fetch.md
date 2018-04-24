@@ -1,5 +1,6 @@
 ## Introduction
 > :warning: WIP Feature, still a POC
+
 One advantage being SSR app is the ability to fetch from server instead of client. Imagine you want to fetch the article on the server so that the Googlebot/crawlers able to crawl and index your page.
 
 ## Prerequisites
