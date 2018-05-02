@@ -86,6 +86,7 @@ const RouteWithSubRoutes = route => (
 
 ```jsx
 /**
+  ctx -> (req, res)
   @returns {Promise}
 **/
 FeatureView.getInitialProps = (ctx, store) => {
