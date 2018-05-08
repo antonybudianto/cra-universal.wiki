@@ -6,3 +6,5 @@ List of known issues:
 - Using renderToNodeStream limits you to render helmet on server, and sending custom status code based on app router context
 - If you enabled Service worker, it's expected to see non-rendered page when viewing the page source (somehow page source will show SW-cached page). You can use curl to check the rendered page
 - Fetching data based on route is WIP
+
+If you've ideas on how to solve the issue, please discuss or send a PR!
