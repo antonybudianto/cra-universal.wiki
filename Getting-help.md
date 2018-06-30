@@ -10,6 +10,8 @@ Please, be noted, no one, I mean, no one, is obligated to help you in ANY means.
 Remember this is [MIT licensed](https://github.com/antonybudianto/cra-universal/blob/master/LICENSE).
 I don't want to see any "why my code didn't work" or "why no update". This is not the primary purpose of the issue tracker. Don't abuse.
 
-Any abuses will get you **blocked** permanently. You can also fork it as your own if you have specific needs.
+You can also fork it as your own if you have specific needs. 
+
+Please keep in mind that any **abuses or rude behavior** will get you **blocked** permanently.
 
 Best regards.
