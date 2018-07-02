@@ -21,7 +21,7 @@ import path from "path";
 import React from "react";
 import { renderToNodeStream } from "react-dom/server";
 import { Provider } from "react-redux";
-import { createReactAppExpress } from "create-react-app-express";
+import { createReactAppExpress } from "@cra-express/core";
 
 import App from "../../src/App";
 import configureStore from "../../src/store/index.js";
