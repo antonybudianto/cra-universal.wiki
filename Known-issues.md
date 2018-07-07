@@ -1,5 +1,5 @@
 List of known issues:
-- Importing svg/img file will cause runtime error on development (asset import didn't re-hydrate properly), but the errors are gone after production build
+- Importing svg/img file will cause runtime warning on development (asset import didn't re-hydrate properly due filename mismatch), but the errors are gone after production build
   - Solution: https://github.com/antonybudianto/cra-universal/issues/16#issuecomment-392305234
 - Latest React Loadable `v5.x.x` is not compatible, for now please stick to version `v4.x.x` or use [loadable-components](https://github.com/smooth-code/loadable-components)
 - Using renderToNodeStream limits you to:
