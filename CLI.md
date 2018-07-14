@@ -10,7 +10,12 @@ It will copy `./templates/server` into the current directory (it should be run o
 cra-universal start
 ```
 
-This will start CRA server for development
+This will start CRA server for development.
+You can also run both client and server by running:
+```sh
+cra-universal start --both
+```
+
 
 ## Build
 ```sh
