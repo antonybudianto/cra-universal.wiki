@@ -1,9 +1,7 @@
 Welcome to the CRA Universal wiki!
 
 ## Introduction
-It's a CLI to enable universal create-react-app features like SSR without ejecting.
-
-Under the hood, it depends on [create-react-app-express](https://github.com/antonybudianto/create-react-app-express) middleware, if you have specific needs, you can make a fork of it and change your dependency.
+It's a CLI to enable universal create-react-app without ejecting and zero-config by default.
 
 Demo is available at https://cra-universal.now.sh
 
