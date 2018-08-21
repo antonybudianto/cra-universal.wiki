@@ -1,3 +1,5 @@
+> Credits: @Zummer
+
 ```javascript
 // package.json
   "scripts": {
