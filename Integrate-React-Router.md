@@ -1,7 +1,7 @@
 This is how you integrate [React Router](https://github.com/ReactTraining/react-router) into server side rendering:
 
 ```js
-// server/src/app.js
+// server/app.js
 
 // you can use `async` function too
 function handleUniversalRender(req, res) {
