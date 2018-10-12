@@ -8,7 +8,7 @@ If you have issue specific to your needs/problems, please do:
 - Create a Pull Request with your solutions to your problem is **more appreciated**
 
 ### Kindly reminder
-- I might be too busy to help 😢, so you might want to post your issue on StackOverflow for better assistance
+- I might be too busy to help 😢, so you might want to post your issue on[StackOverflow](https://stackoverflow.com/search?q=cra-universal) for better assistance
 - You can also fork it as your own if you have specific/opinionated needs
 - I can close any issues without prior notices if the template is not complete
 - I don't help with any 3rd party integration
