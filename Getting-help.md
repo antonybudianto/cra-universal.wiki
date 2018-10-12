@@ -2,9 +2,10 @@
 
 If you have issue specific to your needs/problems, please do:
 - **READ** the README.md and wiki properly
+- **FOLLOW** the issue template, I'll close without notice if it's not complete
 - Make sure your problem is really about cra-universal's **bug**, not **wrong usage**
-- Ask on [StackOverflow](https://stackoverflow.com/search?q=cra-universal), most recommended of all
-- Create a Pull Request with your solutions to your problem
+- Ask on [StackOverflow](https://stackoverflow.com/search?q=cra-universal) (most recommended of all)
+- Create a Pull Request with your solutions to your problem is **more appreciated**
 
 Please, be noted, no one, I mean, no one, is obligated to help you in ANY means.
 Remember this is [MIT licensed](https://github.com/antonybudianto/cra-universal/blob/master/LICENSE).
@@ -15,3 +16,4 @@ You can also fork it as your own if you have specific needs.
 Please keep in mind that any **abuses or rude behavior** will get you **blocked** permanently.
 
 Best regards.
+Antony
