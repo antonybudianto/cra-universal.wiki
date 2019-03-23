@@ -1,77 +1,30 @@
-> Credits: @Zummer
+> Credits: @janjachacz
 
-```javascript
-// package.json
-  "scripts": {
-     "u-init": "cra-universal init"
+Supported since react-scripts@2.1.8
+
+```
+const webpackMerge = require("webpack-merge");
+
+const tsConfig = {
+  resolve: {
+    extensions: [".ts", ".tsx"]
+  },
+  module: {
+    rules: [
+      {
+        test: /\.(ts|tsx)$/,
+        loaders: "babel-loader",
+        options: {
+          babelrc: false,
+          extends: "./node_modules/cra-universal/src/config/server/.babelrc"
+        }
+      }
+    ]
   }
-```
-
-Extract server folder for customization
-```sh
-npm run u-init
-```
-
-Install required dep:
-```sh
-npm install -D webpack-merge ts-loader
-```
-
-Create crau.config.js in cra root folder 
-```
-touch crau.config.js
-```
-
-```javascript
-// crau.config.js
-const webpackMerge = require('webpack-merge');
-
-const myCustomConfig = {
-    resolve: {
-        extensions: ['.ts', '.tsx']
-    },
-    module: {
-        rules: [
-            {
-                test: /\.(ts|tsx)$/,
-                exclude: [/node_modules/],
-                use: [
-                    {
-                        loader: 'ts-loader'
-                    }
-                ]
-            },
-        ]
-    }
 };
 
 module.exports = {
-    webpackPlugins: [],
-    modifyWebpack: (config) => webpackMerge(config, myCustomConfig)
+  webpackPlugins: [],
+  modifyWebpack: config => webpackMerge(config, tsConfig)
 };
-```
-
-``` javascript
-// tslint.json
-{
-...
-  "rules": {
-    "no-console": false
-  }
-}
-```
-
-```javascript
-// tsconfig.json
-{
-  "compilerOptions": {
- ...
-   "rootDirs": ["src", "server"],
-    ...
-  },
-  "exclude": [
-    "server-build",
-    ...
-  ]
-}
 ```
