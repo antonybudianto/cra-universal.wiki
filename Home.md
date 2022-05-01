@@ -3,7 +3,7 @@ Welcome to the CRA Universal wiki!
 ## Introduction
 It's a CLI to enable universal create-react-app without ejecting and zero-config by default.
 
-Demo is available at https://cra-universal.now.sh
+Demo is available at https://codesandbox.io/s/cra-universal-demo-9wnwb7
 
 Contributions are welcomed!
 
