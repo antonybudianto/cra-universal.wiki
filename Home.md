@@ -19,7 +19,7 @@ https://medium.com/@antonybudianto/server-side-rendering-with-react-and-firebase
 
 If you like and use this project, please support it by giving a star ⭐️, and send donations:
 
-Indonesia: https://saweria.co/antonybudianto
-Others: https://opencollective.com/cra-universal
+- Indonesia: https://saweria.co/antonybudianto
+- Others: https://opencollective.com/cra-universal
 
 Thank you!
