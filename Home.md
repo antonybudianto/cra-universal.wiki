@@ -15,5 +15,11 @@ This CLI will probably work on non-CRA users if they follow some of required CRA
 ## Related articles:
 https://medium.com/@antonybudianto/server-side-rendering-with-react-and-firebase-functions-cd67fdb2b605
 
-**If you like this project, please support it by giving a star ⭐️ ! Thank you**
+## Support and Donation
 
+If you like and use this project, please support it by giving a star ⭐️, and send donations:
+
+Indonesia: https://saweria.co/antonybudianto
+Others: https://opencollective.com/cra-universal
+
+Thank you!
