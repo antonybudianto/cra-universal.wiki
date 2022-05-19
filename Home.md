@@ -7,13 +7,7 @@ Demo is available at https://codesandbox.io/s/cra-universal-demo-9wnwb7
 
 Contributions are welcomed!
 
-## Non-CRA users
-This CLI will probably work on non-CRA users if they follow some of required CRA conventions 
-- **src/index.js**, **src/App.js**
-- `<div id="root">...</div>`
-
-## Related articles:
-https://medium.com/@antonybudianto/server-side-rendering-with-react-and-firebase-functions-cd67fdb2b605
+Currently not available for handling Issues, please consider sending PR instead :)
 
 ## Support and Donation
 
