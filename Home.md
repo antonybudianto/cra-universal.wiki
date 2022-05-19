@@ -7,7 +7,7 @@ Demo is available at https://codesandbox.io/s/cra-universal-demo-9wnwb7
 
 Contributions are welcomed!
 
-Currently not available for handling Issues, please consider sending PR instead :)
+Currently not available for handling Issues, please consider sending PR or fork instead :)
 
 ## Support and Donation
 
